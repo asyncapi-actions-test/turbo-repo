@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@action-test-ash17290/ui": "^1.0.0",
-    "@action-test-ash17290/web": "^0.1.3",
+    "@action-test-ash17290/web": "^1.0.0",
     "pkg-a": "*",
     "source-repo": "^1.1.0",
     "tooling-config": "*"
