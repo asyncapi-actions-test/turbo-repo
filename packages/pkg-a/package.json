@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "@action-test-ash17290/eslint-config": "^0.0.1",
-    "@action-test-ash17290/ui": "^0.0.2",
+    "@action-test-ash17290/ui": "^1.0.0",
     "tooling-config": "*"
   }
 }
